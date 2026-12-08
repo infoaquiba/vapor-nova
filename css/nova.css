@@ -85,3 +85,95 @@
   .vapor-body-wrapper { padding: 16px; }
   #vapor-form-wrapper, #vapor-table-wrapper { padding: 14px; }
 }
+
+/* Sidebar identity and navigation */
+#app-navigation:not(.vue) {
+  width: 286px;
+  min-width: 286px;
+  background: linear-gradient(180deg, #111a30 0%, #0c1426 100%);
+  border-right: 1px solid var(--nova-border);
+  color: var(--nova-text);
+}
+.nova-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 26px 22px 22px;
+  border-bottom: 1px solid var(--nova-border);
+  margin-bottom: 10px;
+}
+.nova-brand-mark {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  border-radius: 13px;
+  color: #fff;
+  font-size: 23px;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--nova-accent), var(--nova-accent-2));
+  box-shadow: 0 8px 24px rgba(99, 102, 241, .28);
+}
+.nova-brand-copy { display: flex; flex-direction: column; gap: 3px; }
+.nova-brand-copy strong { color: var(--nova-text); font-size: 17px; letter-spacing: -.3px; }
+.nova-brand-copy small { color: var(--nova-muted); font-size: 9px; font-weight: 750; letter-spacing: 1.5px; }
+#app-navigation:not(.vue) .app-navigation-new { padding: 8px 14px; }
+#app-navigation:not(.vue) .app-navigation-new button {
+  min-height: 42px;
+  border-radius: 11px;
+  font-weight: 650;
+}
+#app-navigation #search-download button {
+  color: #fff;
+  border: 0;
+  background: linear-gradient(110deg, var(--nova-accent), #5865e8 55%, var(--nova-accent-2));
+  box-shadow: 0 8px 22px rgba(99, 102, 241, .2);
+}
+#app-navigation #start-aria2 button {
+  background: rgba(148, 163, 184, .08);
+  border: 1px solid var(--nova-border);
+  color: var(--nova-text);
+}
+#app-navigation:not(.vue)>ul { padding: 12px 12px 18px; }
+#app-navigation:not(.vue)>ul>li {
+  border-radius: 10px;
+  margin-bottom: 5px;
+  transition: background .18s ease, transform .18s ease;
+}
+#app-navigation:not(.vue)>ul>li:hover { background: rgba(148, 163, 184, .08); }
+#app-navigation:not(.vue)>ul>li a {
+  border-radius: 10px;
+  color: #c5d0e6;
+  font-weight: 550;
+  padding-left: 38px;
+}
+#app-navigation:not(.vue)>ul>li.active,
+#app-navigation:not(.vue)>ul>li.active>a,
+#app-navigation:not(.vue)>ul>li a.selected,
+#app-navigation:not(.vue)>ul>li a.active {
+  background: rgba(139, 92, 246, .17);
+  color: #fff;
+}
+#app-navigation .app-navigation-entry-bullet {
+  background: linear-gradient(135deg, var(--nova-accent), var(--nova-accent-2));
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  left: 16px;
+}
+#app-navigation .app-navigation-entry-utils-counter {
+  background: rgba(148, 163, 184, .13);
+  border-radius: 999px;
+  color: #dce7ff;
+  min-width: 25px;
+}
+#app-navigation #app-settings {
+  border-top: 1px solid var(--nova-border);
+  background: transparent;
+}
+#app-navigation #app-settings-header button { color: var(--nova-muted); }
+@media (max-width: 900px) {
+  #app-navigation:not(.vue) { width: 250px; min-width: 250px; }
+  .nova-brand { padding: 18px 16px; }
+}
