@@ -1,5 +1,5 @@
 <?php
-
+\OCP\Util::addStyle('vapor', 'nova');
 ?>
 <div id="app-content">
     <!-- app-content-wrapper is optional, only use if app-content-list  -->
