@@ -230,3 +230,63 @@
 @media (max-width: 650px) {
   .nova-page-heading { align-items: flex-start; flex-direction: column; margin-bottom: 18px; }
 }
+
+
+/* Live overview cards */
+.nova-stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0 0 22px;
+}
+.nova-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 18px 17px;
+  border: 1px solid var(--nova-border);
+  border-radius: 15px;
+  background: linear-gradient(145deg, rgba(26, 37, 62, .96), rgba(17, 26, 45, .96));
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .13);
+}
+.nova-stat-icon {
+  display: grid;
+  place-items: center;
+  width: 39px;
+  height: 39px;
+  flex: 0 0 39px;
+  border-radius: 12px;
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, .15);
+  font-size: 19px;
+  font-weight: 800;
+}
+.nova-stat-active .nova-stat-icon { color: #7dd3fc; background: rgba(56, 189, 248, .13); }
+.nova-stat-label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--nova-muted);
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+.nova-stat-card strong {
+  display: block;
+  color: var(--nova-text);
+  font-size: 25px;
+  font-weight: 760;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 1100px) {
+  .nova-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 650px) {
+  .nova-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .nova-stat-card { padding: 13px 11px; gap: 9px; }
+  .nova-stat-icon { width: 33px; height: 33px; flex-basis: 33px; }
+  .nova-stat-card strong { font-size: 21px; }
+  .nova-stat-label { font-size: 10px; white-space: normal; }
+}
