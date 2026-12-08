@@ -9,6 +9,10 @@ $downloadsList = [
 ];
 ?>
 <div id="app-navigation">
+    <div class="nova-brand" aria-label="Vapor Nova">
+        <span class="nova-brand-mark">V</span>
+        <span class="nova-brand-copy"><strong>Vapor Nova</strong><small>DOWNLOAD MANAGER</small></span>
+    </div>
     <?php if (!$ncd_hide_errors): ?>
         <?php foreach ($errors as $error): ?>
             <div data-error-message="<?php print $l->t($error);?>"></div>
@@ -27,7 +31,6 @@ $downloadsList = [
             data-aria2="<?php $aria2_running ? print $l->t('on') : print $l->t('off');?>">
             <?php $aria2_running ? print $l->t('Stop Aria2') : print $l->t('Start Aria2');?>
         </button>
-    </button>
         <?php elseif ($aria2_installed && !$aria2_executable): ?>
         <button type="button" class="icon-power notinstalled" >
             <?php print $l->t("aria2c is installed but not executable");?>
