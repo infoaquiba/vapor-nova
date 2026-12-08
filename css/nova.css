@@ -596,3 +596,117 @@
   #vapor-form-wrapper .option-buttons { flex: 1 1 100%; }
   #vapor-form-wrapper .search-controls-container { flex-direction: column; }
 }
+
+
+/* Search results and settings panels */
+#vapor-table-wrapper .table-row-search {
+  border-color: rgba(56, 189, 248, .34);
+  background: linear-gradient(110deg, rgba(22, 48, 73, .94), rgba(19, 34, 57, .96));
+}
+#vapor-table-wrapper .table-row-search:hover {
+  border-color: rgba(56, 189, 248, .58);
+}
+#vapor-table-wrapper .table-row-search .table-cell-filename a {
+  color: #bae6fd;
+}
+#vapor-admin-settings,
+#vapor-personal-settings {
+  color: var(--nova-text);
+  max-width: 1120px;
+  padding: 24px;
+  border: 1px solid var(--nova-border);
+  border-radius: var(--nova-radius);
+  background: linear-gradient(145deg, rgba(18, 26, 45, .98), rgba(13, 21, 38, .98));
+  box-shadow: 0 18px 48px rgba(0, 0, 0, .18);
+}
+#vapor-admin-settings h3,
+#vapor-personal-settings h3,
+#vapor-admin-settings h2,
+#vapor-personal-settings h2 {
+  margin: 0 0 18px;
+  color: #f3f6ff;
+  font-size: 18px;
+  font-weight: 750;
+  letter-spacing: -.35px;
+}
+#vapor-admin-settings label,
+#vapor-personal-settings label {
+  display: inline-block;
+  margin: 0 0 7px;
+  color: #bdcbe2;
+  font-size: 12px;
+  font-weight: 650;
+}
+#vapor-admin-settings [id$="-container"],
+#vapor-personal-settings [id$="-container"],
+#vapor-admin-settings .custom-settings-container,
+#vapor-personal-settings .custom-settings-container {
+  min-width: 0;
+  margin: 0 0 14px;
+  padding: 14px;
+  border: 1px solid rgba(148, 163, 184, .13);
+  border-radius: 12px;
+  background: rgba(148, 163, 184, .045);
+}
+#vapor-admin-settings input:not([type="checkbox"]),
+#vapor-personal-settings input:not([type="checkbox"]),
+#vapor-admin-settings select,
+#vapor-personal-settings select,
+#vapor-admin-settings textarea,
+#vapor-personal-settings textarea {
+  box-sizing: border-box;
+  min-height: 40px;
+  max-width: 100%;
+  padding: 8px 11px;
+  border: 1px solid var(--nova-border);
+  border-radius: 9px;
+  background: rgba(8, 15, 30, .65);
+  color: var(--nova-text);
+}
+#vapor-admin-settings input:focus,
+#vapor-personal-settings input:focus,
+#vapor-admin-settings select:focus,
+#vapor-personal-settings select:focus,
+#vapor-admin-settings textarea:focus,
+#vapor-personal-settings textarea:focus {
+  border-color: rgba(139, 92, 246, .72);
+  outline: 0;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, .13);
+}
+#vapor-admin-settings button,
+#vapor-personal-settings button,
+#vapor-admin-settings input[type="button"],
+#vapor-personal-settings input[type="button"],
+#vapor-admin-settings input[type="submit"],
+#vapor-personal-settings input[type="submit"] {
+  min-height: 38px;
+  padding: 7px 14px;
+  border: 1px solid rgba(139, 92, 246, .32);
+  border-radius: 9px;
+  background: linear-gradient(110deg, rgba(139, 92, 246, .2), rgba(56, 189, 248, .13));
+  color: #eef2ff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#vapor-admin-settings button:hover,
+#vapor-personal-settings button:hover,
+#vapor-admin-settings input[type="button"]:hover,
+#vapor-personal-settings input[type="button"]:hover,
+#vapor-admin-settings input[type="submit"]:hover,
+#vapor-personal-settings input[type="submit"]:hover {
+  border-color: rgba(139, 92, 246, .65);
+  filter: brightness(1.12);
+}
+@media (max-width: 650px) {
+  #vapor-admin-settings,
+  #vapor-personal-settings {
+    padding: 14px;
+  }
+  #vapor-admin-settings [id$="-container"],
+  #vapor-personal-settings [id$="-container"],
+  #vapor-admin-settings .custom-settings-container,
+  #vapor-personal-settings .custom-settings-container {
+    padding: 11px;
+  }
+}
