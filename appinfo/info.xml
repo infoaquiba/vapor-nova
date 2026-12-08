@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <info xmlns:xsi= "http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
     <id>vapor</id>
-    <name>Vapor</name>
-    <summary>Vapor – condensing the web into your cloud</summary>
+    <name>Vapor Nova</name>
+    <summary>Vapor Nova – your downloads, torrents and media in your personal cloud</summary>
     <description>
 Search for torrents within the app from multiple BT sites;
 Control Aria2 and manage download tasks from the web;
