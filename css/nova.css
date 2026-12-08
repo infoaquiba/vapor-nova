@@ -1,0 +1,87 @@
+/* Vapor Nova — visual refresh */
+:root {
+  --nova-bg: #0b1020;
+  --nova-surface: #121a2d;
+  --nova-surface-2: #18233b;
+  --nova-border: rgba(148, 163, 184, .16);
+  --nova-text: #edf2ff;
+  --nova-muted: #93a4c3;
+  --nova-accent: #8b5cf6;
+  --nova-accent-2: #38bdf8;
+  --nova-radius: 16px;
+}
+#app-content, #app-content-wrapper, .vapor-body-wrapper {
+  color: var(--nova-text);
+}
+#app-content {
+  background: radial-gradient(ellipse at 12% 0%, rgba(91, 73, 190, .18), transparent 42%),
+              radial-gradient(ellipse at 95% 10%, rgba(14, 165, 233, .12), transparent 38%),
+              var(--nova-bg);
+}
+.vapor-body-wrapper {
+  padding: 28px;
+  min-height: 100%;
+}
+#vapor-form-wrapper, #vapor-table-wrapper {
+  background: var(--nova-surface);
+  border: 1px solid var(--nova-border);
+  border-radius: var(--nova-radius);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, .2);
+  padding: 20px;
+  margin: 0 0 20px;
+}
+.vapor-body-wrapper button, .vapor-body-wrapper input,
+.vapor-body-wrapper select, .vapor-body-wrapper textarea {
+  border-radius: 10px;
+}
+.vapor-body-wrapper button.primary,
+.vapor-body-wrapper input[type=submit],
+.vapor-body-wrapper button[type=submit] {
+  background: linear-gradient(110deg, var(--nova-accent), var(--nova-accent-2));
+  border: 0;
+  color: white;
+  font-weight: 650;
+  box-shadow: 0 8px 22px rgba(99, 102, 241, .22);
+}
+.vapor-body-wrapper input, .vapor-body-wrapper select, .vapor-body-wrapper textarea {
+  background: var(--nova-surface-2);
+  border: 1px solid var(--nova-border);
+  color: var(--nova-text);
+}
+#vapor-table-wrapper table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+}
+#vapor-table-wrapper thead th {
+  color: var(--nova-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+#vapor-table-wrapper tbody tr {
+  background: var(--nova-surface-2);
+}
+#vapor-table-wrapper tbody td {
+  border-top: 1px solid var(--nova-border);
+  border-bottom: 1px solid var(--nova-border);
+  padding: 14px 12px;
+}
+#vapor-table-wrapper tbody td:first-child {
+  border-left: 1px solid var(--nova-border);
+  border-radius: 12px 0 0 12px;
+}
+#vapor-table-wrapper tbody td:last-child {
+  border-right: 1px solid var(--nova-border);
+  border-radius: 0 12px 12px 0;
+}
+#vapor-table-wrapper progress {
+  accent-color: var(--nova-accent-2);
+  border-radius: 999px;
+  overflow: hidden;
+}
+@media (max-width: 900px) {
+  .vapor-body-wrapper { padding: 16px; }
+  #vapor-form-wrapper, #vapor-table-wrapper { padding: 14px; }
+}
