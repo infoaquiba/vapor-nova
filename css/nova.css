@@ -300,6 +300,14 @@
 #vapor-table-wrapper .table-body {
   min-width: 680px;
 }
+#vapor-table-wrapper .table-heading .table-row,
+#vapor-table-wrapper .table-body .table-row {
+  grid-template-columns: minmax(220px, 1fr) minmax(120px, .7fr) minmax(84px, .35fr);
+}
+#vapor-table-wrapper.active-downloads .table-heading .table-row,
+#vapor-table-wrapper.active-downloads .table-body .table-row {
+  grid-template-columns: minmax(220px, 1.8fr) minmax(105px, .75fr) minmax(155px, 1.2fr) minmax(84px, .4fr);
+}
 #vapor-table-wrapper .table-heading .table-row {
   display: grid;
   align-items: center;
