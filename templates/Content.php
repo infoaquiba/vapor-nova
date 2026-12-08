@@ -1,6 +1,6 @@
 <?php
-\\OCP\\Util::addStyle('vapor', 'nova');
-\\OCP\\Util::addScript('vapor', 'nova');
+\OCP\Util::addStyle('vapor', 'nova');
+\OCP\Util::addScript('vapor', 'nova');
 $novaCounters = $_['counter'] ?? [];
 ?>
 <div id="app-content">
