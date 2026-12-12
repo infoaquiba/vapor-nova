@@ -1,5 +1,7 @@
 <?php
 declare(strict_types=1);
+$secure = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off');
+session_set_cookie_params(['lifetime'=>0,'path'=>'/','secure'=>$secure,'httponly'=>true,'samesite'=>'Strict']);
 session_start();
 $configFile = '/etc/vapor-nova/config.php';
 if (!is_file($configFile)) { http_response_code(503); exit('Vapor Nova is not configured. See standalone/README.md.'); }
